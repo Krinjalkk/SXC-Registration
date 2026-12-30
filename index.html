@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <title>SX3C Innoventure 2.0 | Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header wrap">
+    <a class="brand" href="./"><span class="brand-mark">SX</span><span>SX3C <small>ST. XAVIER'S COLLEGE</small></span></a>
+    <span class="header-tag">OFFICIAL REGISTRATION PORTAL</span>
+  </header>
+
+  <main class="wrap main-layout">
+    <section class="hero">
+      <p class="eyebrow"><span class="live-dot"></span> SX3C PRESENTS</p>
+      <h1>INNO<span>VENTURE</span><sup>2.0</sup></h1>
+      <p class="hero-copy">Ideas. Innovation. Impact.</p>
+      <p class="hero-note">A platform for students to turn meaningful problems into thoughtful, feasible ideas.</p>
+      <div class="hero-line"></div>
+      <div class="hero-meta"><span>ST. XAVIER'S COLLEGE</span><span>IDEA PITCH COMPETITION</span></div>
+    </section>
+
+    <section class="form-shell">
+      <div class="section-heading">
+        <div><p class="eyebrow">REGISTRATION</p><h2>Build your team.</h2></div>
+        <span class="step-pill">TEAM ENTRY</span>
+      </div>
+      <p class="muted intro">Complete every required field. You may register individually or with up to two other members.</p>
+
+      <form id="registrationForm" novalidate>
+        <div class="field">
+          <label for="teamName">Team name <span>*</span></label>
+          <input id="teamName" name="teamName" maxlength="100" required placeholder="Enter your team name">
+        </div>
+
+        <div class="field">
+          <label for="memberCount">Number of team members <span>*</span></label>
+          <select id="memberCount" name="memberCount" required>
+            <option value="1">1 member — Individual</option>
+            <option value="2">2 members</option>
+            <option value="3">3 members</option>
+          </select>
+        </div>
+
+        <div id="membersContainer" class="members-container"></div>
+
+        <div class="field">
+          <label for="theme">Choose one competition theme <span>*</span></label>
+          <select id="theme" name="theme" required>
+            <option value="">Select a theme</option>
+            <option>AgriTech</option>
+            <option>Startups and Economy</option>
+            <option>Future of Work</option>
+            <option>Financial Inclusion</option>
+            <option>Urban Living</option>
+            <option>Culture and Heritage</option>
+            <option>Mobility and Logistics</option>
+            <option>Frontier Technology</option>
+          </select>
+        </div>
+
+        <section class="payment-panel">
+          <div class="panel-heading"><span class="icon-chip">₨</span><div><p class="eyebrow">REGISTRATION FEE</p><h3>NPR 150 <small>/ team</small></h3></div></div>
+          <p class="muted">Scan the QR code below using your supported payment app. The payment QR will be added by the SX3C organizing team.</p>
+          <div class="qr-display">
+            <img
+              src="assets/payment-qr.png"
+              alt="SX3C Innoventure 2.0 Payment QR"
+            >
+            <p>Scan to pay NPR 150 per team.</p>
+          </div>
+            <div class="qr-frame"><span class="qr-cross">＋</span><strong>PAYMENT QR</strong><small>QR CODE PLACEHOLDER</small></div>
+            <p>Official payment QR will appear here.</p>
+          </div>
+          <div class="field upload-field">
+            <label for="receipt">Upload payment receipt <span>*</span></label>
+            <input id="receipt" name="receipt" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/heic,image/heif" required>
+            <small class="hint">Image files only. Maximum size: 5 MB.</small>
+            <div id="fileName" class="file-name" aria-live="polite">No file selected</div>
+          </div>
+        </section>
+
+        <section class="consent-panel">
+          <p class="eyebrow">INDIVIDUAL CONSENT</p>
+          <h3>Permissions & publication</h3>
+          <p class="muted">Each member must make both choices independently. A member's answer does not determine another member's consent.</p>
+          <div id="consentContainer"></div>
+        </section>
+
+        <label class="review-check"><input id="accuracy" type="checkbox" required><span>I confirm that the information provided is accurate and that all listed members have personally made their consent selections.</span></label>
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+        <button id="submitButton" class="primary-button" type="submit"><span>Submit registration</span><span aria-hidden="true">↗</span></button>
+        <p class="privacy-note">Your registration details and receipt will be accessible to authorized SX3C organizers for event administration.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>SX3C · SXC COMPUTER CLUB</span><span>INNOVENTURE 2.0</span></footer>
+</body>
+</html>
