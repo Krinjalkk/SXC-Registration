@@ -22,7 +22,17 @@
   font-weight: 700;
 }
 
+.hero h1 {
+    white-space: nowrap;
+}
+
 .hero h1 span {
     display: inline;
-    white-space: nowrap;
+}
+
+.hero h1 sup {
+    display: block;
+    font-size: 0.5em;
+    margin-top: 5px;
+    line-height: 1;
 }
